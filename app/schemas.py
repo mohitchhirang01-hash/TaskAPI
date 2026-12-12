@@ -9,5 +9,6 @@ class task(BaseModel):
     name: str
     cdate: datetime
     xdate: datetime
+    priority: str
     active: bool
 
