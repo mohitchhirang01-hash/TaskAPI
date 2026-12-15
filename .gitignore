@@ -1,3 +1,4 @@
 __pycache__
 .env
 fastapi_postgresql_sqlalchemy_psycopg_connection_guide.md
+audit.md
